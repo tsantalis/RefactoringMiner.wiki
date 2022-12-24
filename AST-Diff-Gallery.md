@@ -3,6 +3,9 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 1. **Nested Extract Method refactorings** in [commit](https://github.com/infinispan/infinispan/commit/043030723632627b0908dca6b24dae91d3dfd938#diff-ff7ba92c49c47752148c07827783b63152a40be7ec6c3b7932e7503e63a4c758)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DistributedCacheStream.html)]
 
+2. **Nested Extract Method refactorings** in [commit](https://github.com/google/j2objc/commit/d05d92de40542e85f9f26712d976e710be82914e?diff=split#diff-7b2671d21e8beab3f660fc76451e15410c4624b4911230c2d1ee109422fa4ac9)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/StatementGenerator.html)]
+
 2. **12 duplicated code fragments extracted from the same method** in [commit](https://github.com/phishman3579/java-algorithms-implementation/commit/ab98bcacf6e5bf1c3a06f6bcca68f178f880ffc9#diff-c05682e2df89f5bb4f016f35a2b9a0d53853b2eeb1c5074efd84596313ce0526)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/SortsTiming.html)]
 
