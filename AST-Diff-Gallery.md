@@ -4,4 +4,6 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 
 [Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DistributedCacheStream.html)
 
-2.
+2. 12 duplicated code fragments extracted from the same method in [commit](https://github.com/phishman3579/java-algorithms-implementation/commit/ab98bcacf6e5bf1c3a06f6bcca68f178f880ffc9#diff-c05682e2df89f5bb4f016f35a2b9a0d53853b2eeb1c5074efd84596313ce0526)
+
+[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/SortsTiming.html)
