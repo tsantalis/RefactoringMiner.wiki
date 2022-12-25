@@ -9,13 +9,16 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 3. **Nested Extract Method refactorings** in [commit](https://github.com/skylot/jadx/commit/2d8d4164830631d3125575f055b417c5addaa22f?diff=split#diff-569ef7c336deb17468c64425f018df7d27747dee1844305703f01d33ae51d5dc)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/JavaClass.html)]
 
+4. **Extract Method refactorings + control restructuring** in [commit](https://github.com/javaparser/javaparser/commit/2d3f5e219af9d1ba916f1dc21a6169a41a254632)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/Difference.html)]
+
 ### Multi-Mappings
 
-4. **Nested Extract Method refactorings with duplicated code** in [commit](https://github.com/spring-projects/spring-boot/commit/becced5f0b7bac8200df7a5706b568687b517b90#diff-181e25db0419c2507d3e3ff6a24969388d5ab9e2c43aa6aaf27753418a801eb0)
+5. **Nested Extract Method refactorings with duplicated code** in [commit](https://github.com/spring-projects/spring-boot/commit/becced5f0b7bac8200df7a5706b568687b517b90#diff-181e25db0419c2507d3e3ff6a24969388d5ab9e2c43aa6aaf27753418a801eb0)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/ApplicationPidFileWriterTests.html)]
 
-5. **12 duplicated code fragments extracted from the same method** in [commit](https://github.com/phishman3579/java-algorithms-implementation/commit/ab98bcacf6e5bf1c3a06f6bcca68f178f880ffc9#diff-c05682e2df89f5bb4f016f35a2b9a0d53853b2eeb1c5074efd84596313ce0526)
+6. **12 duplicated code fragments extracted from the same method** in [commit](https://github.com/phishman3579/java-algorithms-implementation/commit/ab98bcacf6e5bf1c3a06f6bcca68f178f880ffc9#diff-c05682e2df89f5bb4f016f35a2b9a0d53853b2eeb1c5074efd84596313ce0526)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/SortsTiming.html)]
 
-6. **Merged and extracted statements out of if-else-if** in [commit](https://github.com/liferay/liferay-plugins/commit/7c7ecf4cffda166938efd0ae34830e2979c25c73#diff-685c23de6ec190cf9008b52295e9fe3714c9efa7fcd94f7747abb8d56909b154)
+7. **Merged and extracted statements out of if-else-if** in [commit](https://github.com/liferay/liferay-plugins/commit/7c7ecf4cffda166938efd0ae34830e2979c25c73#diff-685c23de6ec190cf9008b52295e9fe3714c9efa7fcd94f7747abb8d56909b154)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/ResourcePermissionModelListener.html)]
