@@ -9,7 +9,7 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 3. **Nested Extract Method refactorings** in [commit](https://github.com/skylot/jadx/commit/2d8d4164830631d3125575f055b417c5addaa22f?diff=split#diff-569ef7c336deb17468c64425f018df7d27747dee1844305703f01d33ae51d5dc)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/JavaClass.html)]
 
-4. **Extract Method refactorings + control restructuring** in [commit](https://github.com/javaparser/javaparser/commit/2d3f5e219af9d1ba916f1dc21a6169a41a254632)
+4. **Extract Method refactorings + control flow restructuring** in [commit](https://github.com/javaparser/javaparser/commit/2d3f5e219af9d1ba916f1dc21a6169a41a254632)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/Difference.html)]
 
 ### Multi-Mappings
