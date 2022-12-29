@@ -14,7 +14,7 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 4. **Extract Method refactorings + control flow restructuring** in [commit](https://github.com/javaparser/javaparser/commit/2d3f5e219af9d1ba916f1dc21a6169a41a254632)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/Difference.html)]
 
-5. **Extract Method refactorings + control flow restructuring** in [commit](https://github.com/apache/hive/commit/102b23b16bf26cbf439009b4b95542490a082710#diff-b56582bf8499ba6fded856b33390aa5956a7381d49b4666f49ce969920aab774)
+5. **Extract Method refactorings + Move Method refactorings** in [commit](https://github.com/apache/hive/commit/102b23b16bf26cbf439009b4b95542490a082710#diff-b56582bf8499ba6fded856b33390aa5956a7381d49b4666f49ce969920aab774)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/Commands.html)]
 
 ### Multi-Mappings
