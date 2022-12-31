@@ -30,3 +30,6 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 
 9. **Merged if-else-if conditionals** in [commit](https://github.com/spring-projects/spring-framework/commit/7dd8dc62a5fa08e3cc99d2388ff62f5825151fb9?diff=split#diff-ea43e736983102ff93143d5a8e5a0e63837233bafa3a5f8bae78256211ed9113)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/AbstractMessageConverterMethodProcessor.html)]
+
+10. **Merged catch blocks** in [commit](https://github.com/Graylog2/graylog2-server/commit/2ef067fc70055fc4d55c75937303414ddcf07e0e#diff-2f8d86efb17573256fd297df4aa0560bf3e2fc1cf6107813f9b197d41d6bc9c4)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/GraylogControl.html)]
