@@ -27,3 +27,6 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 
 8. **Merged and extracted statements out of if-else-if** in [commit](https://github.com/liferay/liferay-plugins/commit/7c7ecf4cffda166938efd0ae34830e2979c25c73#diff-685c23de6ec190cf9008b52295e9fe3714c9efa7fcd94f7747abb8d56909b154)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/ResourcePermissionModelListener.html)]
+
+9. **Merged if-else-if conditionals** in [commit](https://github.com/spring-projects/spring-framework/commit/7dd8dc62a5fa08e3cc99d2388ff62f5825151fb9?diff=split#diff-ea43e736983102ff93143d5a8e5a0e63837233bafa3a5f8bae78256211ed9113)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/AbstractMessageConverterMethodProcessor.html)]
