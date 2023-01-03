@@ -34,5 +34,5 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 10. **Merged catch blocks** in [commit](https://github.com/Graylog2/graylog2-server/commit/2ef067fc70055fc4d55c75937303414ddcf07e0e#diff-2f8d86efb17573256fd297df4aa0560bf3e2fc1cf6107813f9b197d41d6bc9c4)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/GraylogControl.html)]
 
-11. **Duplicated try-finally block between original and extracted method in [commit](https://github.com/JoanZapata/android-iconify/commit/eb500cca282e39d01a9882e1d0a83186da6d1a26#diff-2fe5c14966a1a59ebb2dc8a0bf80a912a96e5175e44269813f20e3e91824df8f)
+11. **Duplicated try-finally block between original and extracted method** in [commit](https://github.com/JoanZapata/android-iconify/commit/eb500cca282e39d01a9882e1d0a83186da6d1a26#diff-2fe5c14966a1a59ebb2dc8a0bf80a912a96e5175e44269813f20e3e91824df8f)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/Utils.html)]
