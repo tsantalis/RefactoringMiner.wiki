@@ -17,7 +17,7 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 5. **Extract Method refactorings + Move Method refactorings** in [commit](https://github.com/apache/hive/commit/102b23b16bf26cbf439009b4b95542490a082710#diff-b56582bf8499ba6fded856b33390aa5956a7381d49b4666f49ce969920aab774)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/Commands.html)]
 
-### Multi-Mappings
+### Multi-Mappings (many to one)
 
 6. **Nested Extract Method refactorings with duplicated code** in [commit](https://github.com/spring-projects/spring-boot/commit/becced5f0b7bac8200df7a5706b568687b517b90#diff-181e25db0419c2507d3e3ff6a24969388d5ab9e2c43aa6aaf27753418a801eb0)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/ApplicationPidFileWriterTests.html)]
@@ -34,5 +34,10 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 10. **Merged catch blocks** in [commit](https://github.com/Graylog2/graylog2-server/commit/2ef067fc70055fc4d55c75937303414ddcf07e0e#diff-2f8d86efb17573256fd297df4aa0560bf3e2fc1cf6107813f9b197d41d6bc9c4)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/GraylogControl.html)]
 
+### Multi-Mappings (one to many)
+
 11. **Duplicated try-finally block between original and extracted method** in [commit](https://github.com/JoanZapata/android-iconify/commit/eb500cca282e39d01a9882e1d0a83186da6d1a26#diff-2fe5c14966a1a59ebb2dc8a0bf80a912a96e5175e44269813f20e3e91824df8f)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/Utils.html)]
+
+12. **Statement split and moved in if-else-if** in [commit](https://github.com/gradle/gradle/commit/f841d8dda2bf461f595755f85c3eba786783702d#diff-12b88abefaf6ad74adaa2014bf9d10284a1b9f527a114c278fe17198444f7b15)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DefaultGradleLauncher.html)]
