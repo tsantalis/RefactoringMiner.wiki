@@ -36,7 +36,7 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 
 ### Multi-Mappings (one to many)
 
-11. **Duplicated try-finally block between original and extracted method** in [commit](https://github.com/JoanZapata/android-iconify/commit/eb500cca282e39d01a9882e1d0a83186da6d1a26#diff-2fe5c14966a1a59ebb2dc8a0bf80a912a96e5175e44269813f20e3e91824df8f)
+11. **Try-finally block duplicated between original and extracted method** in [commit](https://github.com/JoanZapata/android-iconify/commit/eb500cca282e39d01a9882e1d0a83186da6d1a26#diff-2fe5c14966a1a59ebb2dc8a0bf80a912a96e5175e44269813f20e3e91824df8f)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/Utils.html)]
 
 12. **Statement split and moved in if-else-if** in [commit](https://github.com/gradle/gradle/commit/f841d8dda2bf461f595755f85c3eba786783702d#diff-12b88abefaf6ad74adaa2014bf9d10284a1b9f527a114c278fe17198444f7b15)
