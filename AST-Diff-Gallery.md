@@ -28,16 +28,19 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 8. **Merged and extracted statements out of if-else-if** in [commit](https://github.com/liferay/liferay-plugins/commit/7c7ecf4cffda166938efd0ae34830e2979c25c73#diff-685c23de6ec190cf9008b52295e9fe3714c9efa7fcd94f7747abb8d56909b154)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/ResourcePermissionModelListener.html)]
 
-9. **Merged if-else-if conditionals** in [commit](https://github.com/spring-projects/spring-framework/commit/7dd8dc62a5fa08e3cc99d2388ff62f5825151fb9?diff=split#diff-ea43e736983102ff93143d5a8e5a0e63837233bafa3a5f8bae78256211ed9113)
+9. **Merged variable declaration statements out of if-else-if** in [commit](https://github.com/jfinal/jfinal/commit/881baed894540031bd55e402933bcad28b74ca88#diff-e19efa6dd99d3caacc529cb4b7d1038422f5f791ce618b4c6c48cbf9d2ef68e3)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/ActionMapping.html)]
+
+10. **Merged if-else-if conditionals** in [commit](https://github.com/spring-projects/spring-framework/commit/7dd8dc62a5fa08e3cc99d2388ff62f5825151fb9?diff=split#diff-ea43e736983102ff93143d5a8e5a0e63837233bafa3a5f8bae78256211ed9113)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/AbstractMessageConverterMethodProcessor.html)]
 
-10. **Merged catch blocks** in [commit](https://github.com/Graylog2/graylog2-server/commit/2ef067fc70055fc4d55c75937303414ddcf07e0e#diff-2f8d86efb17573256fd297df4aa0560bf3e2fc1cf6107813f9b197d41d6bc9c4)
+11. **Merged catch blocks** in [commit](https://github.com/Graylog2/graylog2-server/commit/2ef067fc70055fc4d55c75937303414ddcf07e0e#diff-2f8d86efb17573256fd297df4aa0560bf3e2fc1cf6107813f9b197d41d6bc9c4)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/GraylogControl.html)]
 
 ### Multi-Mappings (one to many)
 
-11. **Try-finally block duplicated between original and extracted method** in [commit](https://github.com/JoanZapata/android-iconify/commit/eb500cca282e39d01a9882e1d0a83186da6d1a26#diff-2fe5c14966a1a59ebb2dc8a0bf80a912a96e5175e44269813f20e3e91824df8f)
+12. **Try-finally block duplicated between original and extracted method** in [commit](https://github.com/JoanZapata/android-iconify/commit/eb500cca282e39d01a9882e1d0a83186da6d1a26#diff-2fe5c14966a1a59ebb2dc8a0bf80a912a96e5175e44269813f20e3e91824df8f)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/Utils.html)]
 
-12. **Statement split and moved in if-else-if** in [commit](https://github.com/gradle/gradle/commit/f841d8dda2bf461f595755f85c3eba786783702d#diff-12b88abefaf6ad74adaa2014bf9d10284a1b9f527a114c278fe17198444f7b15)
+13. **Statement split and moved in if-else-if** in [commit](https://github.com/gradle/gradle/commit/f841d8dda2bf461f595755f85c3eba786783702d#diff-12b88abefaf6ad74adaa2014bf9d10284a1b9f527a114c278fe17198444f7b15)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DefaultGradleLauncher.html)]
