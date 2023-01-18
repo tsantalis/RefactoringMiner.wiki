@@ -45,7 +45,5 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 13. **Statement split and moved in if-else-if** in [commit](https://github.com/gradle/gradle/commit/f841d8dda2bf461f595755f85c3eba786783702d#diff-12b88abefaf6ad74adaa2014bf9d10284a1b9f527a114c278fe17198444f7b15)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DefaultGradleLauncher.html)]
 
-### Inline Method
-
-14. **Nested Inline Method refactoring** in [commit](https://github.com/eclipse-vertx/vert.x/commit/32a8c9086040fd6d6fa11a214570ee4f75a4301f#diff-57221d2c4184bd0dffb8889781eb0a8e6ef8df43e9261ac3d45ec0b8c1ab2591)
+14. **Nested Inline Method refactoring with two call sites** in [commit](https://github.com/eclipse-vertx/vert.x/commit/32a8c9086040fd6d6fa11a214570ee4f75a4301f#diff-57221d2c4184bd0dffb8889781eb0a8e6ef8df43e9261ac3d45ec0b8c1ab2591)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/HttpServerImpl.html)]
