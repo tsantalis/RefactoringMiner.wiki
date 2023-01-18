@@ -50,3 +50,8 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 
 15. **Nested Inline Method refactoring with two call sites** in [commit](https://github.com/eclipse-vertx/vert.x/commit/32a8c9086040fd6d6fa11a214570ee4f75a4301f#diff-57221d2c4184bd0dffb8889781eb0a8e6ef8df43e9261ac3d45ec0b8c1ab2591)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/HttpServerImpl.html)]
+
+### Semantic diff
+
+16. **Replace Loop with Stream API pipeline** in [commit](https://github.com/checkstyle/checkstyle/commit/de022d2434e58dd633fd50a7f9bb50565a8767b5#diff-8d79bbea519f24da958d8608a14921c166d70e3cf4b8b22f8faf9f22a7241daf)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/PropertyCacheFile.html)]
