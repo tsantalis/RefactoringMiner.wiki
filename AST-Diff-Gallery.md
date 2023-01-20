@@ -55,3 +55,8 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 
 16. **Replace Loop with Stream API pipeline** in [commit](https://github.com/checkstyle/checkstyle/commit/de022d2434e58dd633fd50a7f9bb50565a8767b5#diff-8d79bbea519f24da958d8608a14921c166d70e3cf4b8b22f8faf9f22a7241daf)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/PropertyCacheFile.html)]
+
+### Overlapping refactorings
+
+17. **Inline Method with overlapping Rename Method and 2x Extract Variable refactorings** in [commit](https://github.com/puniverse/quasar/commit/56d4b999e8be70be237049708f019c278c356e71?diff=split#diff-fcc8c84affef5ee98a2f5d8d581d915698ab3f44a04233ec73d76775a1be002e)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/Fiber.html)]
