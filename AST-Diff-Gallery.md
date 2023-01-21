@@ -60,3 +60,6 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 
 17. **Inline Method with overlapping Rename Method and 2x Extract Variable refactorings** in [commit](https://github.com/puniverse/quasar/commit/56d4b999e8be70be237049708f019c278c356e71?diff=split#diff-fcc8c84affef5ee98a2f5d8d581d915698ab3f44a04233ec73d76775a1be002e)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/Fiber.html)]
+
+18. **Split Conditional with overlapping 2x Extract Variable refactorings** in [commit](https://github.com/hibernate/hibernate-orm/commit/5329bba1ea724eabf5783c71e5127b8f84ad0fcc#diff-0389f3acd0df80c656b8d6033ec71f0fc063a49f037115d63dde321f46af5df1)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/AnnotationBinder.html)]
