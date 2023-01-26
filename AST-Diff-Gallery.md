@@ -68,3 +68,6 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 
 19. **Duplicated methods merged to single method** in [commit](https://github.com/checkstyle/checkstyle/commit/0a1a4c6e94c9b3b73b21b323f14ae7b7337b1b44#diff-53107268c5f517054756dc73dca09db673c59ff812b31e0267a770407a723139)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/FinalLocalVariableCheck.html)]
+
+20. **Functionality of two methods merged to single method** in [commit](https://gerrit.googlesource.com/jgit/+/2fbcba41e365752681f635c706d577e605d3336a)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/PackWriter.html)]
