@@ -63,3 +63,8 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 
 18. **Split Conditional with overlapping 2x Extract Variable refactorings** in [commit](https://github.com/hibernate/hibernate-orm/commit/5329bba1ea724eabf5783c71e5127b8f84ad0fcc#diff-0389f3acd0df80c656b8d6033ec71f0fc063a49f037115d63dde321f46af5df1)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/AnnotationBinder.html)]
+
+### Merge Method
+
+19. **Duplicated methods merged to single method** in [commit](https://github.com/checkstyle/checkstyle/commit/0a1a4c6e94c9b3b73b21b323f14ae7b7337b1b44#diff-53107268c5f517054756dc73dca09db673c59ff812b31e0267a770407a723139)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/FinalLocalVariableCheck.html)]
