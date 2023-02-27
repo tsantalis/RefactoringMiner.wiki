@@ -71,3 +71,8 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 
 20. **Functionality of two methods merged to single method** in [commit](https://gerrit.googlesource.com/jgit/+/2fbcba41e365752681f635c706d577e605d3336a)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/PackWriter.html)]
+
+### Split Method
+
+21. **Tests split into Null and NotNull cases** in [commit](https://github.com/apache/commons-lang/commit/d9a2c69a9d1db6072e1d7b7ea4fcbd5c15d20b5d#diff-8e45d646cf2e5ff71a66f4c3393781f4f815e61c8685e7ca374a8d9bd0a847c3)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DateUtilsTest.html)]
