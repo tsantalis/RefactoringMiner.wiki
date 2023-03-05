@@ -70,15 +70,18 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 20. **Split Conditional with overlapping 2x Extract Variable refactorings** in [commit](https://github.com/hibernate/hibernate-orm/commit/5329bba1ea724eabf5783c71e5127b8f84ad0fcc#diff-0389f3acd0df80c656b8d6033ec71f0fc063a49f037115d63dde321f46af5df1)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/AnnotationBinder.html)]
 
+21. **Renamed and reordered methods** in [commit](https://github.com/apache/commons-lang/commit/5111ae7db08a70323a51a21df0bbaf46f21e072e#diff-ad3693552a9088880c9418f7db7847718c91c98f33ac15bfbcaf14c971333b19)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DurationFormatUtils.html)]
+
 ### Merge Method
 
-21. **Duplicated methods merged to single method** in [commit](https://github.com/checkstyle/checkstyle/commit/0a1a4c6e94c9b3b73b21b323f14ae7b7337b1b44#diff-53107268c5f517054756dc73dca09db673c59ff812b31e0267a770407a723139)
+22. **Duplicated methods merged to single method** in [commit](https://github.com/checkstyle/checkstyle/commit/0a1a4c6e94c9b3b73b21b323f14ae7b7337b1b44#diff-53107268c5f517054756dc73dca09db673c59ff812b31e0267a770407a723139)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/FinalLocalVariableCheck.html)]
 
-22. **Functionality of two methods merged to single method** in [commit](https://gerrit.googlesource.com/jgit/+/2fbcba41e365752681f635c706d577e605d3336a)
+23. **Functionality of two methods merged to single method** in [commit](https://gerrit.googlesource.com/jgit/+/2fbcba41e365752681f635c706d577e605d3336a)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/PackWriter.html)]
 
 ### Split Method
 
-23. **Tests split into Null and NotNull cases** in [commit](https://github.com/apache/commons-lang/commit/d9a2c69a9d1db6072e1d7b7ea4fcbd5c15d20b5d#diff-8e45d646cf2e5ff71a66f4c3393781f4f815e61c8685e7ca374a8d9bd0a847c3)
+24. **Tests split into Null and NotNull cases** in [commit](https://github.com/apache/commons-lang/commit/d9a2c69a9d1db6072e1d7b7ea4fcbd5c15d20b5d#diff-8e45d646cf2e5ff71a66f4c3393781f4f815e61c8685e7ca374a8d9bd0a847c3)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DateUtilsTest.html)]
