@@ -46,7 +46,7 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 14. **36 duplicated code fragments extracted from the same method** in [commit](https://github.com/phishman3579/java-algorithms-implementation/commit/ab98bcacf6e5bf1c3a06f6bcca68f178f880ffc9#diff-f0e65337182d08028ae4b8b0f261db39b2c3a143cefdadad3435fba40830dae5)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DataStructuresTiming.html)]
 
-15. **19 duplicated code fragments extracted from 19 different test method** in [commit](https://github.com/spring-projects/spring-boot/commit/cb98ee25ff52bf97faebe3f45cdef0ced9b4416e#diff-c0191699ffddda3119feb211eefa1105f84d6932fa7f50f7a7d5602137da4af0)
+15. **19 duplicated code fragments extracted from 19 different test methods** in [commit](https://github.com/spring-projects/spring-boot/commit/cb98ee25ff52bf97faebe3f45cdef0ced9b4416e#diff-c0191699ffddda3119feb211eefa1105f84d6932fa7f50f7a7d5602137da4af0)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/WebMvcAutoConfigurationTests.html)]
 
 ### Multi-Mappings (one to many)
