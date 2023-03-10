@@ -60,31 +60,34 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 18. **Nested Inline Method refactoring with two call sites** in [commit](https://github.com/eclipse-vertx/vert.x/commit/32a8c9086040fd6d6fa11a214570ee4f75a4301f#diff-57221d2c4184bd0dffb8889781eb0a8e6ef8df43e9261ac3d45ec0b8c1ab2591)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/HttpServerImpl.html)]
 
+19. **Inline Method refactorings with multiple call sites** in [commit](https://github.com/real-logic/Aeron/commit/35893c115ba23bd62a7036a33390420f074ce660)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DriverConductorTest.html)]
+
 ### Semantic diff
 
-19. **Replace Loop with Stream API pipeline** in [commit](https://github.com/checkstyle/checkstyle/commit/de022d2434e58dd633fd50a7f9bb50565a8767b5#diff-8d79bbea519f24da958d8608a14921c166d70e3cf4b8b22f8faf9f22a7241daf)
+20. **Replace Loop with Stream API pipeline** in [commit](https://github.com/checkstyle/checkstyle/commit/de022d2434e58dd633fd50a7f9bb50565a8767b5#diff-8d79bbea519f24da958d8608a14921c166d70e3cf4b8b22f8faf9f22a7241daf)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/PropertyCacheFile.html)]
 
 ### Overlapping refactorings
 
-20. **Inline Method with overlapping Rename Method and 2x Extract Variable refactorings** in [commit](https://github.com/puniverse/quasar/commit/56d4b999e8be70be237049708f019c278c356e71?diff=split#diff-fcc8c84affef5ee98a2f5d8d581d915698ab3f44a04233ec73d76775a1be002e)
+21. **Inline Method with overlapping Rename Method and 2x Extract Variable refactorings** in [commit](https://github.com/puniverse/quasar/commit/56d4b999e8be70be237049708f019c278c356e71?diff=split#diff-fcc8c84affef5ee98a2f5d8d581d915698ab3f44a04233ec73d76775a1be002e)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/Fiber.html)]
 
-21. **Split Conditional with overlapping 2x Extract Variable refactorings** in [commit](https://github.com/hibernate/hibernate-orm/commit/5329bba1ea724eabf5783c71e5127b8f84ad0fcc#diff-0389f3acd0df80c656b8d6033ec71f0fc063a49f037115d63dde321f46af5df1)
+22. **Split Conditional with overlapping 2x Extract Variable refactorings** in [commit](https://github.com/hibernate/hibernate-orm/commit/5329bba1ea724eabf5783c71e5127b8f84ad0fcc#diff-0389f3acd0df80c656b8d6033ec71f0fc063a49f037115d63dde321f46af5df1)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/AnnotationBinder.html)]
 
-22. **Renamed and reordered methods** in [commit](https://github.com/apache/commons-lang/commit/5111ae7db08a70323a51a21df0bbaf46f21e072e#diff-ad3693552a9088880c9418f7db7847718c91c98f33ac15bfbcaf14c971333b19)
+23. **Renamed and reordered methods** in [commit](https://github.com/apache/commons-lang/commit/5111ae7db08a70323a51a21df0bbaf46f21e072e#diff-ad3693552a9088880c9418f7db7847718c91c98f33ac15bfbcaf14c971333b19)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DurationFormatUtils.html)]
 
 ### Merge Method
 
-23. **Duplicated methods merged to single method** in [commit](https://github.com/checkstyle/checkstyle/commit/0a1a4c6e94c9b3b73b21b323f14ae7b7337b1b44#diff-53107268c5f517054756dc73dca09db673c59ff812b31e0267a770407a723139)
+24. **Duplicated methods merged to single method** in [commit](https://github.com/checkstyle/checkstyle/commit/0a1a4c6e94c9b3b73b21b323f14ae7b7337b1b44#diff-53107268c5f517054756dc73dca09db673c59ff812b31e0267a770407a723139)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/FinalLocalVariableCheck.html)]
 
-24. **Functionality of two methods merged to single method** in [commit](https://gerrit.googlesource.com/jgit/+/2fbcba41e365752681f635c706d577e605d3336a)
+25. **Functionality of two methods merged to single method** in [commit](https://gerrit.googlesource.com/jgit/+/2fbcba41e365752681f635c706d577e605d3336a)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/PackWriter.html)]
 
 ### Split Method
 
-25. **Tests split into Null and NotNull cases** in [commit](https://github.com/apache/commons-lang/commit/d9a2c69a9d1db6072e1d7b7ea4fcbd5c15d20b5d#diff-8e45d646cf2e5ff71a66f4c3393781f4f815e61c8685e7ca374a8d9bd0a847c3)
+26. **Tests split into Null and NotNull cases** in [commit](https://github.com/apache/commons-lang/commit/d9a2c69a9d1db6072e1d7b7ea4fcbd5c15d20b5d#diff-8e45d646cf2e5ff71a66f4c3393781f4f815e61c8685e7ca374a8d9bd0a847c3)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DateUtilsTest.html)]
