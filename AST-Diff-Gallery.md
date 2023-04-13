@@ -94,3 +94,8 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 
 27. **Tests split into Null and NotNull cases** in [commit](https://github.com/apache/commons-lang/commit/d9a2c69a9d1db6072e1d7b7ea4fcbd5c15d20b5d#diff-8e45d646cf2e5ff71a66f4c3393781f4f815e61c8685e7ca374a8d9bd0a847c3)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DateUtilsTest.html)]
+
+### Move Code between Methods
+
+28. *Code moved from test method to setUp method** in [commit](https://github.com/apache/drill/commit/2800c57981f27d04b97e5994c3f6325ca301f110#diff-9485e7b5d0250073ebd421406e19915d732bb7091fc8716986e174e1b9dac99d)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/RMBlobManagerTest.html)]
