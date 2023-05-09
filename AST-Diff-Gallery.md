@@ -52,50 +52,53 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 16. **Merged and extracted statements out of if-else** in [commit](https://github.com/thymeleaf/thymeleaf/commit/378ba37750a9cb1b19a6db434dfa59308f721ea6)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/BlockAwareReader.html)]
 
+17. **Merged statements under merged if conditionals** in [commit](https://github.com/facebook/facebook-android-sdk/commit/e813a0be86c87366157a0201e6c61662cadee586#diff-3799893d4ea10f5d00ead5cf4f7820ead28358d692d96e7f5f33ffbe958df9ae)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/HelloFacebookSampleActivity.html)]
+
 ### Multi-Mappings (one to many)
 
-17. **Try-finally block duplicated between original and extracted method** in [commit](https://github.com/JoanZapata/android-iconify/commit/eb500cca282e39d01a9882e1d0a83186da6d1a26#diff-2fe5c14966a1a59ebb2dc8a0bf80a912a96e5175e44269813f20e3e91824df8f)
+18. **Try-finally block duplicated between original and extracted method** in [commit](https://github.com/JoanZapata/android-iconify/commit/eb500cca282e39d01a9882e1d0a83186da6d1a26#diff-2fe5c14966a1a59ebb2dc8a0bf80a912a96e5175e44269813f20e3e91824df8f)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/Utils.html)]
 
-18. **Statement split and moved in if-else-if** in [commit](https://github.com/gradle/gradle/commit/f841d8dda2bf461f595755f85c3eba786783702d#diff-12b88abefaf6ad74adaa2014bf9d10284a1b9f527a114c278fe17198444f7b15)
+19. **Statement split and moved in if-else-if** in [commit](https://github.com/gradle/gradle/commit/f841d8dda2bf461f595755f85c3eba786783702d#diff-12b88abefaf6ad74adaa2014bf9d10284a1b9f527a114c278fe17198444f7b15)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DefaultGradleLauncher.html)]
 
-19. **Nested Inline Method refactoring with two call sites** in [commit](https://github.com/eclipse-vertx/vert.x/commit/32a8c9086040fd6d6fa11a214570ee4f75a4301f#diff-57221d2c4184bd0dffb8889781eb0a8e6ef8df43e9261ac3d45ec0b8c1ab2591)
+20. **Nested Inline Method refactoring with two call sites** in [commit](https://github.com/eclipse-vertx/vert.x/commit/32a8c9086040fd6d6fa11a214570ee4f75a4301f#diff-57221d2c4184bd0dffb8889781eb0a8e6ef8df43e9261ac3d45ec0b8c1ab2591)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/HttpServerImpl.html)]
 
-20. **Inline Method refactorings with multiple call sites** in [commit](https://github.com/real-logic/Aeron/commit/35893c115ba23bd62a7036a33390420f074ce660)
+21. **Inline Method refactorings with multiple call sites** in [commit](https://github.com/real-logic/Aeron/commit/35893c115ba23bd62a7036a33390420f074ce660)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DriverConductorTest.html)]
 
 ### Semantic diff
 
-21. **Replace Loop with Stream API pipeline** in [commit](https://github.com/checkstyle/checkstyle/commit/de022d2434e58dd633fd50a7f9bb50565a8767b5#diff-8d79bbea519f24da958d8608a14921c166d70e3cf4b8b22f8faf9f22a7241daf)
+22. **Replace Loop with Stream API pipeline** in [commit](https://github.com/checkstyle/checkstyle/commit/de022d2434e58dd633fd50a7f9bb50565a8767b5#diff-8d79bbea519f24da958d8608a14921c166d70e3cf4b8b22f8faf9f22a7241daf)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/PropertyCacheFile.html)]
 
 ### Overlapping refactorings
 
-22. **Inline Method with overlapping Rename Method and 2x Extract Variable refactorings** in [commit](https://github.com/puniverse/quasar/commit/56d4b999e8be70be237049708f019c278c356e71?diff=split#diff-fcc8c84affef5ee98a2f5d8d581d915698ab3f44a04233ec73d76775a1be002e)
+23. **Inline Method with overlapping Rename Method and 2x Extract Variable refactorings** in [commit](https://github.com/puniverse/quasar/commit/56d4b999e8be70be237049708f019c278c356e71?diff=split#diff-fcc8c84affef5ee98a2f5d8d581d915698ab3f44a04233ec73d76775a1be002e)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/Fiber.html)]
 
-23. **Split Conditional with overlapping 2x Extract Variable refactorings** in [commit](https://github.com/hibernate/hibernate-orm/commit/5329bba1ea724eabf5783c71e5127b8f84ad0fcc#diff-0389f3acd0df80c656b8d6033ec71f0fc063a49f037115d63dde321f46af5df1)
+24. **Split Conditional with overlapping 2x Extract Variable refactorings** in [commit](https://github.com/hibernate/hibernate-orm/commit/5329bba1ea724eabf5783c71e5127b8f84ad0fcc#diff-0389f3acd0df80c656b8d6033ec71f0fc063a49f037115d63dde321f46af5df1)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/AnnotationBinder.html)]
 
-24. **Renamed and reordered methods** in [commit](https://github.com/apache/commons-lang/commit/5111ae7db08a70323a51a21df0bbaf46f21e072e#diff-ad3693552a9088880c9418f7db7847718c91c98f33ac15bfbcaf14c971333b19)
+25. **Renamed and reordered methods** in [commit](https://github.com/apache/commons-lang/commit/5111ae7db08a70323a51a21df0bbaf46f21e072e#diff-ad3693552a9088880c9418f7db7847718c91c98f33ac15bfbcaf14c971333b19)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DurationFormatUtils.html)]
 
 ### Merge Method
 
-25. **Duplicated methods merged to single method** in [commit](https://github.com/checkstyle/checkstyle/commit/0a1a4c6e94c9b3b73b21b323f14ae7b7337b1b44#diff-53107268c5f517054756dc73dca09db673c59ff812b31e0267a770407a723139)
+26. **Duplicated methods merged to single method** in [commit](https://github.com/checkstyle/checkstyle/commit/0a1a4c6e94c9b3b73b21b323f14ae7b7337b1b44#diff-53107268c5f517054756dc73dca09db673c59ff812b31e0267a770407a723139)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/FinalLocalVariableCheck.html)]
 
-26. **Functionality of two methods merged to single method** in [commit](https://gerrit.googlesource.com/jgit/+/2fbcba41e365752681f635c706d577e605d3336a)
+27. **Functionality of two methods merged to single method** in [commit](https://gerrit.googlesource.com/jgit/+/2fbcba41e365752681f635c706d577e605d3336a)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/PackWriter.html)]
 
 ### Split Method
 
-27. **Tests split into Null and NotNull cases** in [commit](https://github.com/apache/commons-lang/commit/d9a2c69a9d1db6072e1d7b7ea4fcbd5c15d20b5d#diff-8e45d646cf2e5ff71a66f4c3393781f4f815e61c8685e7ca374a8d9bd0a847c3)
+28. **Tests split into Null and NotNull cases** in [commit](https://github.com/apache/commons-lang/commit/d9a2c69a9d1db6072e1d7b7ea4fcbd5c15d20b5d#diff-8e45d646cf2e5ff71a66f4c3393781f4f815e61c8685e7ca374a8d9bd0a847c3)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/DateUtilsTest.html)]
 
 ### Move Code between Methods
 
-28. **Code moved from test method to setUp method** in [commit](https://github.com/apache/drill/commit/2800c57981f27d04b97e5994c3f6325ca301f110#diff-9485e7b5d0250073ebd421406e19915d732bb7091fc8716986e174e1b9dac99d)
+29. **Code moved from test method to setUp method** in [commit](https://github.com/apache/drill/commit/2800c57981f27d04b97e5994c3f6325ca301f110#diff-9485e7b5d0250073ebd421406e19915d732bb7091fc8716986e174e1b9dac99d)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/RMBlobManagerTest.html)]
