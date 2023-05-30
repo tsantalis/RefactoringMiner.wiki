@@ -102,3 +102,6 @@ Here you can find some case studies demonstrating the advanced diff capabilities
 
 29. **Code moved from test method to setUp method** in [commit](https://github.com/apache/drill/commit/2800c57981f27d04b97e5994c3f6325ca301f110#diff-9485e7b5d0250073ebd421406e19915d732bb7091fc8716986e174e1b9dac99d)
 [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/RMBlobManagerTest.html)]
+
+30. **Code moved from multiple test methods to setUp method** in [commit](https://github.com/apache/camel//commit/f0144f2612fab85c9f992b39d8cdd71db44bbd09#diff-3163a5c420bb6bca40fff03f31beb8f77bcab73196a3ab6a895276684ee95af3)
+[[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/FilteringXmlStreamWriterTest.html)]
