@@ -1,7 +1,7 @@
 Here you can find some case studies demonstrating the advanced diff capabilities of RefactoringMiner.
 
 ### Java to Kotlin Migration
-**Overlapping Inline Variable refactorings** in [commit](https://github.com/square/okhttp/commit/34bb12533b56eacd7b03c13b87dede4204d48629) [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/MockWebServerTest.html)]
+#### **Overlapping Inline Variable refactorings** in [commit](https://github.com/square/okhttp/commit/34bb12533b56eacd7b03c13b87dede4204d48629) [[Click to view Diff](https://users.encs.concordia.ca/~nikolaos/diffGallery/MockWebServerTest.html)]
 
 ### Extract Method
 
